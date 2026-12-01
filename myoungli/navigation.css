@@ -1,0 +1,88 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css");
+
+@media screen {
+  body.has-arcana-nav {
+    padding-top: calc(59px + env(safe-area-inset-top));
+  }
+}
+
+.arcana-nav {
+  background: #ffffffbf;
+  border-bottom-color: #ffffff99;
+  color: #172033;
+  backdrop-filter: blur(20px);
+  box-shadow: 0 4px 24px #4f46e50f;
+  font-family: Pretendard, 'Noto Sans KR', sans-serif;
+}
+
+.arcana-nav .arcana-btn {
+  background: #ffffffe6;
+  border-color: #e2e8f0;
+  color: #172033;
+  box-shadow: 0 2px 10px #00000008;
+}
+
+.arcana-nav .arcana-btn:hover {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+}
+
+.arcana-nav :is(a, button):focus-visible,
+.arcana-top:focus-visible {
+  outline: 2px solid #7c3aed;
+  outline-offset: 3px;
+}
+
+.arcana-index-nav .arcana-nav-title {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -.3px;
+  background: linear-gradient(135deg, #4f46e5, #ec4899);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.study-detail .arcana-nav-title {
+  max-width: calc(100% - 270px);
+  font-size: 17px;
+  font-weight: 900;
+}
+
+@media (max-width: 480px) {
+  .study-detail .arcana-nav-title {
+    max-width: calc(100% - 230px);
+    font-size: 15px;
+  }
+}
+
+.category-menu {
+  max-height: calc(100vh - 75px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+  max-height: calc(100dvh - 75px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+  overflow-y: auto;
+}
+
+.arcana-top {
+  background: #fff;
+  border-color: #e2e8f0;
+  color: #7c3aed;
+  box-shadow: 0 4px 18px #0f172a12;
+}
+
+.arcana-top:hover {
+  background: #f5f3ff;
+  border-color: #c4b5fd;
+}
+
+.study-footer {
+  padding: 30px 20px 76px;
+  border-top: 1px solid #e2e8f0;
+  background: #ffffffbf;
+  color: #475569;
+  font-size: 13px;
+  text-align: center;
+}
+
+.study-footer a {
+  color: #6d28d9;
+}

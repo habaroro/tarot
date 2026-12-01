@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>명리 스터디 노트</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../uni/study-nav.css">
+<link rel="stylesheet" href="navigation.css">
+<script src="../uni/category-menu.js" defer></script>
+<script src="../uni/study-top.js" defer></script>
+<style>
+:root{--bg:#f6f1e7;--card:#fffdf8;--ink:#2b2a26;--sub:#6f6a5e;--green:#2f6f6a;--green-d:#24524e;--red:#b5442d;--gold:#c9a35a;--line:#e7dfcf;--shadow:0 6px 24px rgba(60,50,30,.08)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:'Noto Sans KR',-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;line-height:1.75;font-size:16px}
+.hz{font-family:'Noto Serif KR','Batang',serif;font-weight:900}
+.hero{max-width:960px;margin:0 auto;padding:42px 20px 30px;text-align:center}
+.hero .sub{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:2px;color:var(--green-d);background:#e3efee;border-radius:999px;padding:5px 16px}
+.hero h1{font-family:'Noto Serif KR','Batang',serif;font-size:42px;font-weight:900;letter-spacing:-1px;margin:18px 0 10px}
+.hero h1 .dot{color:var(--red)}
+.hero p{color:var(--sub);font-size:15.5px;max-width:520px;margin:0 auto}
+.chips{max-width:960px;margin:26px auto 0;padding:0 20px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.chips button{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 18px;font:inherit;font-size:13.5px;font-weight:700;color:var(--sub);cursor:pointer}
+.chips button.on{background:var(--green);border-color:var(--green);color:#fff}
+.wrap{max-width:960px;margin:0 auto;padding:34px 20px 70px}
+.sec-title{font-family:'Noto Serif KR','Batang',serif;font-size:20px;font-weight:900;margin:26px 0 16px;padding-left:12px;border-left:4px solid var(--red)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:860px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.cards{grid-template-columns:1fr}}
+a.card{text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--shadow);display:block;transition:transform .15s, box-shadow .15s}
+a.card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(60,50,30,.14)}
+.card .no{font-family:'Noto Serif KR',serif;font-size:13px;font-weight:900;color:var(--gold);letter-spacing:1px}
+.card h3{font-size:17px;font-weight:900;margin:6px 0 4px;font-family:'Noto Serif KR',serif}
+.card .hz2{font-size:12.5px;color:var(--sub);font-weight:400}
+.card p{font-size:13.5px;color:var(--sub);margin:8px 0 0}
+.card .tag{display:inline-block;margin-top:12px;font-size:11px;font-weight:700;color:var(--green-d);background:#e3efee;border-radius:999px;padding:2px 10px}
+.cards.two{grid-template-columns:repeat(2,1fr)}
+@media(max-width:560px){.cards.two{grid-template-columns:1fr}}
+.card.wide{grid-column:span 3}
+@media(max-width:860px){.card.wide{grid-column:span 2}}
+@media(max-width:560px){.card.wide{grid-column:span 1}}
+</style>
+<style>th{background:#d8c9a3 !important;color:#332b1f !important;}</style></head>
+<body class="has-arcana-nav arcana-index-page">
+<nav class="category-header arcana-nav arcana-index-nav" aria-label="페이지 이동">
+  <div class="arcana-nav-start">
+    <a class="arcana-btn arcana-back" href="../index.html" aria-label="메인 페이지로 돌아가기" title="메인 페이지로 돌아가기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg></a>
+  </div>
+  <span class="arcana-nav-title">명리 스터디 노트</span>
+  <div class="category-switcher">
+    <button type="button" class="arcana-btn category-toggle" aria-label="카테고리 메뉴 열기" aria-expanded="false" aria-controls="category-menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <div id="category-menu" class="category-menu" hidden>
+      <p>카테고리 이동</p>
+      <a href="../juyeok/index.html"><span>주역 타로</span><small>64괘 카드</small></a>
+      <a href="../horoscope/index.html"><span>호로스코프벨린</span><small>52장 카드</small></a>
+      <a href="../uni/index.html"><span>유니버셜 웨이트 타로</span><small>78장 카드</small></a>
+      <a href="../color/index.html"><span>컬러 타로</span><small>색상별 카드</small></a>
+      <a href="../arrange.html"><span>배열법</span><small>타로 배열법 가이드</small></a>
+      <a href="../soulnum.html"><span>생일수 보기</span><small>생일로 알아보는 타로</small></a>
+      <a href="index.html" aria-current="page"><span>명리 스터디</span><small>15차시 학습 노트</small></a>
+      <a class="category-home" href="../index.html">메인으로</a>
+    </div>
+  </div>
+</nav>
+<header class="hero">
+  <span class="sub">STUDY NOTE · 命理學</span>
+  <h1>명리 스터디 노트<span class="dot">.</span></h1>
+  <p>명리심리상담사 과정 교안(전정훈) 15차시 전체를 보기 편하게 정리한 스터디 노트입니다. 차시 카드를 눌러 학습하세요.</p>
+</header>
+<div class="chips" id="chips">
+  <button data-c="all" class="on">✨ 전체</button>
+  <button data-c="basic">🌱 기초 이론</button>
+  <button data-c="compose">🧭 명·운 작성법</button>
+  <button data-c="psy">🧠 심리 분석</button>
+  <button data-c="case">💬 상담 실전</button>
+</div>
+<main class="wrap">
+  <h2 class="sec-title">차시 목록 <span style="font-size:13px;color:var(--sub);font-weight:400">— 01~13차시</span></h2>
+  <div class="cards" id="cards">
+    <a id="cha01" class="card" data-c="basic" href="cha01.html"><span class="no">01</span><h3>명리학의 기원 <span class="hz2">命理學의 始原</span></h3><p>명리심리상담사란? 동양오술, 삼명학과 자평학, 중국·한국 명리학의 역사.</p><span class="tag">기초</span></a>
+    <a id="cha02" class="card" data-c="basic" href="cha02.html"><span class="no">02</span><h3>명리학의 기초 <span class="hz2">四柱八字</span></h3><p>사주팔자의 구조, 10천간·12지지, 천간의 합과 극, 지지의 육합·충·삼합.</p><span class="tag">기초</span></a>
+    <a id="cha03" class="card" data-c="basic" href="cha03.html"><span class="no">03</span><h3>음양오행과 적용 <span class="hz2">陰陽五行</span></h3><p>추연의 오덕종시설, 음(陰)·양(陽)의 어원, 오행(五材)의 탄생 배경.</p><span class="tag">기초</span></a>
+    <a id="cha04" class="card" data-c="compose" href="cha04.html"><span class="no">04</span><h3>명(命) 작성법 <span class="hz2">四柱 作成</span></h3><p>입춘세수, 24절기와 월주, 시간 30분 보정, 일간에 따른 시주 구성.</p><span class="tag">작성법</span></a>
+    <a id="cha05" class="card" data-c="compose" href="cha05.html"><span class="no">05</span><h3>운(運) 작성법 <span class="hz2">大運 作成</span></h3><p>대운이 10년인 이유, 양남음녀 순행·음남양녀 역행, 대운수 계산 실례.</p><span class="tag">작성법</span></a>
+    <a id="cha06" class="card" data-c="psy" href="cha06.html"><span class="no">06</span><h3>십신의 구분과 심리 <span class="hz2">十神</span></h3><p>십신 10가지의 정의와 구분법, 십신별 심리, 십신이 없을 때의 결함.</p><span class="tag">심리</span></a>
+    <a id="cha07" class="card" data-c="psy" href="cha07.html"><span class="no">07</span><h3>십신의 심리 특징 <span class="hz2">性情 分析</span></h3><p>성격 분석 10단계, 일간 왕쇠 심리, 십신 10개의 장단점과 업무·직업 적성.</p><span class="tag">심리</span></a>
+    <a id="cha08" class="card" data-c="psy" href="cha08.html"><span class="no">08</span><h3>육친의 구분과 심리 <span class="hz2">六親</span></h3><p>비아자·아생자·아극자·극아자·생아자, 남자·여자 육친 구분과 적용 예.</p><span class="tag">심리</span></a>
+    <a id="cha09" class="card" data-c="psy" href="cha09.html"><span class="no">09</span><h3>지장간의 원리와 심리 <span class="hz2">支藏干</span></h3><p>여기·중기·정기, 사생지·사왕지·사고지, 사령(司令)을 찾는 법과 심리.</p><span class="tag">심리</span></a>
+    <a id="cha10" class="card" data-c="psy" href="cha10.html"><span class="no">10</span><h3>용신의 구분과 심리 <span class="hz2">用神</span></h3><p>팔정격과 육신, 사길신·사흉신의 순용과 역용, 변격·겸격, 용신별 적성.</p><span class="tag">심리</span></a>
+    <a id="cha11" class="card" data-c="case" href="cha11.html"><span class="no">11</span><h3>궁에 의한 심리 구분 <span class="hz2">宮</span></h3><p>사궁(조상·부모·배우자·자식궁), 형충회합의 심리, 12신살의 의미.</p><span class="tag">실전</span></a>
+    <a id="cha12" class="card" data-c="case" href="cha12.html"><span class="no">12</span><h3>운에 의한 심리 변화 <span class="hz2">運의 通變</span></h3><p>시진·일진·절운·세운·대운, 성중유패와 패중유성, 통변 적용 예시.</p><span class="tag">실전</span></a>
+    <a id="cha13" class="card" data-c="case" href="cha13.html"><span class="no">13</span><h3>내방자의 심리 구분 <span class="hz2">來訪四柱</span></h3><p>내방사주 읽는 법, 궁별 형충회합 주제, 십신×성패 심리 요약표.</p><span class="tag">실전</span></a>
+  </div>
+
+  <div id="caseSection">
+  <h2 class="sec-title">명리상담 실례 <span style="font-size:13px;color:var(--sub);font-weight:400">— 실전 사례 2편</span></h2>
+  <div class="cards two">
+    <a id="cha14" class="card" data-c="case" href="cha14.html"><span class="no">14</span><h3>명리상담 실례 1 <span class="hz2">看命 實例</span></h3><p>본성·활동·결정·대운 4단 프레임으로 읽는 실제 상담 사례 10건.</p><span class="tag">실전</span></a>
+    <a id="cha15" class="card" data-c="case" href="cha15.html"><span class="no">15</span><h3>명리상담 실례 2 — 신수(身數) <span class="hz2">歲運·節運 대입</span></h3><p>한 해·한 달의 신수를 세운·절운에 대입해 읽는 방법과 실제 상담 사례.</p><span class="tag">실전</span></a>
+  </div>
+  </div>
+</main>
+<footer class="study-footer">출처: 명리심리상담사 전정훈 교안 · 전정훈, 『기초자평명리학』(혜경출판사, 2010)</footer>
+<script>
+var chips=document.getElementById('chips'),cards=document.querySelectorAll('a.card'),caseSec=document.getElementById('caseSection');
+chips.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+chips.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+var c=b.dataset.c;cards.forEach(function(card){card.style.display=(c==='all'||card.dataset.c===c)?'':'none'});
+caseSec.style.display=(c==='all'||c==='case')?'':'none';});
+</script>
+</body>
+</html>
