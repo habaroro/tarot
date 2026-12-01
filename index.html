@@ -826,7 +826,7 @@
             justify-content: space-between;
             align-items: flex-end;
             padding: 0 26px;
-            margin-bottom: 16px;
+            margin-bottom: 8px;
         }
 
         .study-title {
@@ -859,7 +859,7 @@
             display: flex;
             align-items: flex-start;
             gap: 14px;
-            padding: 8px 18px 20px;
+            padding: 16px 18px 28px;
             scrollbar-width: none;
             cursor: grab;
             user-select: none;
@@ -895,14 +895,14 @@
             backdrop-filter: blur(24px) saturate(1.5);
             -webkit-backdrop-filter: blur(24px) saturate(1.5);
             border: 1px solid var(--glass-border);
-            box-shadow: var(--glass-shadow), inset 0 1px 0 rgba(255, 255, 255, .65);
+            box-shadow: 0 8px 18px -6px rgba(36, 28, 83, .24), inset 0 1px 0 rgba(255, 255, 255, .65);
             transform: translateZ(0);
             backface-visibility: hidden;
         }
 
         .s-card:hover {
             transform: translateY(-4px);
-            box-shadow: 0 16px 48px rgba(108, 92, 231, .16), inset 0 1px 0 rgba(255, 255, 255, .8);
+            box-shadow: 0 12px 22px -6px rgba(36, 28, 83, .32), inset 0 1px 0 rgba(255, 255, 255, .8);
         }
 
         .s-card:active {
@@ -964,6 +964,12 @@
             width: 84px;
             height: 84px;
             object-fit: contain;
+        }
+
+        .sc-symbol {
+            color: var(--primary);
+            font-size: 3rem;
+            font-weight: 800;
         }
 
         .sc-num {
@@ -1307,15 +1313,13 @@
             </a>
         </section>
 
-        <!-- 6. 타로 공부 캐러셀 -->
-        <section class="study-section reveal" style="transition-delay:.22s">
+        <section class="study-section reveal" aria-labelledby="tarot-study-title" style="transition-delay:.22s">
             <div class="study-header">
-                <h2 class="study-title">타로 공부, <span class="accent">시작하기</span></h2>
+                <h2 class="study-title" id="tarot-study-title">타로 공부, <span class="accent">시작하기</span></h2>
                 <span class="study-tag">Swipe →</span>
             </div>
 
-            <div class="carousel" id="carousel" role="list">
-
+            <div class="carousel" role="list">
                 <a href="juyeok/index.html" class="s-card has-ripple" role="listitem">
                     <div class="sc-vis">
                         <div class="sc-vis-bg sc-vis-bg-1"></div>
@@ -1326,7 +1330,7 @@
                         </div>
                     </div>
                     <div class="sc-body">
-                        <div class="sc-title">주역타로 시작하기</div>
+                        <div class="sc-title">주역 타로</div>
                         <div class="sc-desc">64괘의 심오한 세계를<br>한 눈에 파악하는 법</div>
                         <div class="sc-foot">
                             <div class="sc-pills">
@@ -1360,17 +1364,38 @@
                     </div>
                 </a>
 
+                <a href="color/index.html" class="s-card has-ripple" role="listitem">
+                    <div class="sc-vis">
+                        <div class="sc-vis-bg sc-vis-bg-1"></div>
+                        <div class="sc-num">03</div>
+                        <div class="sc-float">
+                            <span class="sc-symbol" aria-hidden="true">🎨</span>
+                        </div>
+                    </div>
+                    <div class="sc-body">
+                        <div class="sc-title">컬러 타로</div>
+                        <div class="sc-desc">22가지 색의 상징과<br>카드별 해석 살펴보기</div>
+                        <div class="sc-foot">
+                            <div class="sc-pills">
+                                <span class="sc-pill sc-pill-1">컬러</span>
+                                <span class="sc-pill sc-pill-1">22가지</span>
+                            </div>
+                            <div class="sc-arrow">→</div>
+                        </div>
+                    </div>
+                </a>
+
                 <a href="horoscope/index.html" class="s-card has-ripple" role="listitem">
                     <div class="sc-vis">
                         <div class="sc-vis-bg sc-vis-bg-3"></div>
-                        <div class="sc-num">03</div>
+                        <div class="sc-num">04</div>
                         <div class="sc-float">
                             <img src="./img/icon_moonstar.png" alt="벨린" loading="lazy"
                                 onerror="this.outerHTML='<span style=font-size:3.2rem>🌟</span>'">
                         </div>
                     </div>
                     <div class="sc-body">
-                        <div class="sc-title">호로스코프 벨린</div>
+                        <div class="sc-title">호로스코프벨린</div>
                         <div class="sc-desc">직관적인 상징과<br>별자리로 읽어내기</div>
                         <div class="sc-foot">
                             <div class="sc-pills">
@@ -1385,7 +1410,7 @@
                 <a href="arrange.html" class="s-card has-ripple" role="listitem">
                     <div class="sc-vis">
                         <div class="sc-vis-bg sc-vis-bg-4"></div>
-                        <div class="sc-num">04</div>
+                        <div class="sc-num">05</div>
                         <div class="sc-float">
                             <img src="./img/icon_arrange.png" alt="배열법" loading="lazy"
                                 onerror="this.outerHTML='<span style=font-size:3.2rem>🃏</span>'">
@@ -1403,14 +1428,43 @@
                         </div>
                     </div>
                 </a>
-
             </div>
 
-            <div class="dots" id="dots" aria-hidden="true">
+            <div class="dots" aria-hidden="true">
                 <div class="dot on"></div>
                 <div class="dot"></div>
                 <div class="dot"></div>
                 <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+        </section>
+
+        <section class="study-section reveal" aria-labelledby="myoungli-study-title" style="transition-delay:.26s">
+            <div class="study-header">
+                <h2 class="study-title" id="myoungli-study-title">명리 공부, <span class="accent">시작하기</span></h2>
+            </div>
+
+            <div class="carousel" role="list">
+                <a href="myoungli/index.html" class="s-card has-ripple" role="listitem">
+                    <div class="sc-vis">
+                        <div class="sc-vis-bg sc-vis-bg-4"></div>
+                        <div class="sc-num">01</div>
+                        <div class="sc-float">
+                            <span class="sc-symbol" aria-hidden="true">命理</span>
+                        </div>
+                    </div>
+                    <div class="sc-body">
+                        <div class="sc-title">명리학 공부</div>
+                        <div class="sc-desc">사주명리 기초부터<br>상담 실전까지</div>
+                        <div class="sc-foot">
+                            <div class="sc-pills">
+                                <span class="sc-pill sc-pill-4">사주명리</span>
+                                <span class="sc-pill sc-pill-4">15차시</span>
+                            </div>
+                            <div class="sc-arrow">→</div>
+                        </div>
+                    </div>
+                </a>
             </div>
         </section>
 
@@ -1488,15 +1542,14 @@
         });
 
         // 캐러셀 도트 + 드래그
-        (() => {
-            const wrap = document.getElementById('carousel');
-            const dots = document.querySelectorAll('.dot');
-            const cards = wrap.querySelectorAll('.s-card');
-            if (!wrap || dots.length === 0) return;
+        document.querySelectorAll('.study-section').forEach(section => {
+            const wrap = section.querySelector('.carousel');
+            const dots = section.querySelectorAll('.dot');
+            if (dots.length === 0) return;
 
             wrap.addEventListener('scroll', () => {
-                const cw = cards[0].offsetWidth + 14;
-                const idx = Math.round(wrap.scrollLeft / cw);
+                const maxScroll = wrap.scrollWidth - wrap.clientWidth;
+                const idx = maxScroll > 0 ? Math.round(wrap.scrollLeft / maxScroll * (dots.length - 1)) : 0;
                 dots.forEach((d, i) => d.classList.toggle('on', i === idx));
             }, { passive: true });
 
@@ -1521,7 +1574,7 @@
                     if (moved) { e.preventDefault(); moved = false; }
                 });
             });
-        })();
+        });
 
 
         // Floating Dock — 약간 스크롤 후 등장
