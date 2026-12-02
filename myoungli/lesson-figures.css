@@ -7,3 +7,9 @@
   width: 100%;
   height: auto;
 }
+
+@media screen and (max-width: 640px) {
+  .study-detail main figure {
+    width: 100%;
+  }
+}
